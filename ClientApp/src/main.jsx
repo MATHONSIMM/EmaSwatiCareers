@@ -6,6 +6,7 @@ import { Header, Footer, Toast } from './ui.jsx';
 import * as P from './public.jsx';
 import { CvBuilder } from './cv.jsx';
 import { Portal } from './portal.jsx';
+import { InstallLink } from './install.jsx';
 
 const page = r => {
   const [a, b, c] = r.split('/').filter(Boolean);
@@ -28,6 +29,6 @@ const page = r => {
 const App = () => {
   const r = useRoute(), [el, title] = page(r);
   useEffect(() => { document.title = title.includes('EmaSwati') ? title : title + ' | EmaSwati Careers'; }, [title]);
-  return <><Header /><main id="main" tabIndex="-1">{el}</main><Footer /><Toast /></>;
+  return <><Header /><main id="main" tabIndex="-1">{el}</main><Footer install={<InstallLink />} /><Toast /></>;
 };
 createRoot(document.getElementById('root')).render(<App />);

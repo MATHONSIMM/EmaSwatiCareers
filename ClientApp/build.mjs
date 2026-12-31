@@ -11,6 +11,9 @@ else {
   fs.rmSync('../preview', { recursive: true, force: true });
   fs.cpSync('../wwwroot/app', '../preview/app', { recursive: true });
   fs.cpSync('../wwwroot/img', '../preview/img', { recursive: true });
+  fs.copyFileSync('../wwwroot/sw.js', '../preview/sw.js');
+  // The static copy uses # links, so the app shortcuts need them too.
+  fs.writeFileSync('../preview/manifest.webmanifest', fs.readFileSync('../wwwroot/manifest.webmanifest', 'utf8').replace(/"url": "\.\//g, '"url": "./#'));
   fs.writeFileSync('../preview/index.html', `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,7 +25,13 @@ else {
 <meta name="robots" content="noindex">
 <meta property="og:title" content="EmaSwati Careers">
 <meta property="og:description" content="Connecting Talent to Opportunity. Demo site with sample vacancies.">
+<meta name="theme-color" content="#073B8C">
 <link rel="icon" type="image/png" href="img/icon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/app-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="EmaSwati">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="app/site.css">
 </head>
 <body>

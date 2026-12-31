@@ -35,6 +35,10 @@ Every push to `main` builds the front end and deploys the static demo (`.github/
 | `ClientApp/src` | React pages: `public.jsx`, `portal.jsx`, `cv.jsx`, styles in `site.css` |
 | `wwwroot/img` | Logo, icons and photo |
 
+## Installable app
+
+`wwwroot/manifest.webmanifest` sets the app name, colours and icons (`wwwroot/img/app-*.png`). `wwwroot/sw.js` lets the installed app open offline. Installing needs HTTPS or localhost.
+
 ## Not connected yet
 
 - **Sign-in is a demo.** Anyone can open the staff area. The demo holds no real records, so that is safe there. Do not add real people or vacancies before real sign-in and `[Authorize]` are added.

@@ -103,12 +103,12 @@ export const Social = () => <span className="social">
   {['facebook', 'linkedin', 'youtube'].map(k => <button key={k} type="button" className={k} aria-label={k[0].toUpperCase() + k.slice(1)} onClick={() => toast('This page will be linked once it is created')}>{Brand[k]}</button>)}
   <a className="whatsapp" href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener" aria-label="WhatsApp">{Brand.whatsapp}</a></span>;
 
-export const Footer = () => <footer className="footer">
+export const Footer = ({ install }) => <footer className="footer">
   <div className="wrap">
     <A to="/" className="logo"><img src={IMG + 'mark-light.webp'} width="360" height="282" alt="" loading="lazy" /><img src={IMG + 'wordmark-light.webp'} width="560" height="189" alt="EmaSwati Careers" loading="lazy" /></A>
     <div><h2>Quick links</h2><p className="ql">{[['Home', '/'], ['Find Jobs', '/jobs'], ['Companies', '/companies'], ['Career Centre', '/career-centre'], ['Switch careers', '/career-switch'], ['CV builder', '/cv-builder'], ['About Us', '/about'], ['Help', '/help'], ['Privacy', '/privacy'], ['Terms', '/terms']].map(([t, p]) => <A key={p} to={p}>{t}</A>)}</p></div>
     <div><h2>Stay connected</h2><Social /></div>
-    <div><h2>Contact us</h2><p><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener"><Phone size={15} />WhatsApp +27 72 259 2240</a></p><p><A to="/contact">Send us a message</A></p></div>
+    <div><h2>Contact us</h2><p><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener"><Phone size={15} />WhatsApp +27 72 259 2240</a></p><p><A to="/contact">Send us a message</A></p>{install}</div>
     <div className="unity"><i>Together, we build a stronger Eswatini</i><img src={IMG + 'flag.webp'} width="252" height="204" alt="Flag of Eswatini" loading="lazy" /></div>
   </div>
   <div className="wrap legal"><span>Operated by M-Tech Business Solutions</span><A to="/admin">Staff</A></div>
