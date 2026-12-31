@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+preview/
+ClientApp/node_modules/
+*.user

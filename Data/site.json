@@ -1,0 +1,1208 @@
+{
+ "sample": true,
+ "employers": [
+  {
+   "slug": "m-tech-business-solutions",
+   "name": "M-Tech Business Solutions",
+   "sector": "IT and telecoms",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "initials": "MT",
+   "colour": "#0755B8",
+   "about": "Builds websites, business systems and digital tools for organisations across the region.",
+   "verified": true
+  },
+  {
+   "slug": "sibebe-savings",
+   "name": "Sibebe Savings and Credit",
+   "sector": "Accounting, banking and insurance",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "initials": "SS",
+   "colour": "#1C6B8C",
+   "about": "A member-owned savings and credit business serving households and small traders.",
+   "verified": true
+  },
+  {
+   "slug": "mdzimba-freight",
+   "name": "Mdzimba Freight",
+   "sector": "Transport and logistics",
+   "town": "Matsapha",
+   "region": "Manzini",
+   "initials": "MF",
+   "colour": "#073B8C",
+   "about": "Moves goods between Matsapha, the border posts and the ports.",
+   "verified": true
+  },
+  {
+   "slug": "lusutfu-foods",
+   "name": "Lusutfu Foods",
+   "sector": "Manufacturing and textiles",
+   "town": "Matsapha",
+   "region": "Manzini",
+   "initials": "LF",
+   "colour": "#B3131A",
+   "about": "Packs and distributes staple foods to shops in all four regions.",
+   "verified": true
+  },
+  {
+   "slug": "hlelile-school",
+   "name": "Hlelile Schools Trust",
+   "sector": "Education and training",
+   "town": "Nhlangano",
+   "region": "Shiselweni",
+   "initials": "HS",
+   "colour": "#5A3E9B",
+   "about": "Runs three schools and an adult learning centre in Shiselweni.",
+   "verified": true
+  },
+  {
+   "slug": "ezulwini-ridge-lodge",
+   "name": "Ezulwini Ridge Lodge",
+   "sector": "Hospitality and tourism",
+   "town": "Ezulwini",
+   "region": "Hhohho",
+   "initials": "ER",
+   "colour": "#8A5A00",
+   "about": "A 42-room lodge and conference venue in the Ezulwini Valley.",
+   "verified": true
+  },
+  {
+   "slug": "mbuluzi-estates",
+   "name": "Mbuluzi Estates",
+   "sector": "Agriculture, sugar and forestry",
+   "town": "Simunye",
+   "region": "Lubombo",
+   "initials": "ME",
+   "colour": "#2F6B2F",
+   "about": "Grows sugar cane and citrus on irrigated land in the Lowveld.",
+   "verified": true
+  },
+  {
+   "slug": "siteki-family-clinic",
+   "name": "Siteki Family Clinic",
+   "sector": "Health and social care",
+   "town": "Siteki",
+   "region": "Lubombo",
+   "initials": "SF",
+   "colour": "#A3195B",
+   "about": "Primary care, maternal health and a pharmacy for the Siteki area.",
+   "verified": true
+  },
+  {
+   "slug": "ngwenya-build",
+   "name": "Ngwenya Build and Civil",
+   "sector": "Construction and engineering",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "initials": "NB",
+   "colour": "#4A5568",
+   "about": "Roads, housing and small civil works.",
+   "verified": true
+  },
+  {
+   "slug": "tfolabantfu-trust",
+   "name": "Tfolabantfu Community Trust",
+   "sector": "NGO and development",
+   "town": "Manzini",
+   "region": "Manzini",
+   "initials": "TT",
+   "colour": "#0B6E69",
+   "about": "Runs youth skills and food garden projects with local communities.",
+   "verified": true
+  }
+ ],
+ "jobs": [
+  {
+   "slug": "software-developer",
+   "title": "Software Developer",
+   "employer": "m-tech-business-solutions",
+   "type": "Permanent",
+   "category": "IT and telecoms",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "postedAgo": 1,
+   "closesIn": 24,
+   "salary": null,
+   "experience": "2 to 4 years",
+   "education": "Degree",
+   "summary": "Build and support business web applications for clients, from the database to the screen.",
+   "duties": [
+    "Build features in C#, ASP.NET Core MVC and React",
+    "Design and query SQL databases",
+    "Test your own work and fix defects quickly",
+    "Talk to clients to understand what they need"
+   ],
+   "requirements": [
+    "Degree or diploma in computer science or a related field",
+    "At least two years building web applications",
+    "Good working knowledge of C#, SQL and JavaScript",
+    "A portfolio or code sample you can walk us through"
+   ],
+   "benefits": [
+    "Hybrid working",
+    "Paid certification each year"
+   ],
+   "route": "internal",
+   "featured": true
+  },
+  {
+   "slug": "customer-service-officer",
+   "title": "Customer Service Officer",
+   "employer": "sibebe-savings",
+   "type": "Permanent",
+   "category": "Administration and customer service",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "postedAgo": 2,
+   "closesIn": 16,
+   "salary": "E7,500 to E9,000 a month",
+   "experience": "1 to 2 years",
+   "education": "Diploma",
+   "summary": "Help members at the counter and on the phone, and make sure every query is closed.",
+   "duties": [
+    "Open accounts and update member details",
+    "Answer loan and savings questions",
+    "Log complaints and follow them through"
+   ],
+   "requirements": [
+    "Diploma in business, banking or similar",
+    "One year in a customer-facing job",
+    "Fluent English and siSwati"
+   ],
+   "benefits": [
+    "Medical aid contribution",
+    "Staff savings rate"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "operations-assistant",
+   "title": "Operations Assistant",
+   "employer": "mdzimba-freight",
+   "type": "Permanent",
+   "category": "Transport and logistics",
+   "town": "Matsapha",
+   "region": "Manzini",
+   "postedAgo": 3,
+   "closesIn": 12,
+   "salary": "E6,800 a month",
+   "experience": "1 to 2 years",
+   "education": "EGCSE or equivalent",
+   "summary": "Keep trucks, paperwork and drivers moving on time.",
+   "duties": [
+    "Prepare delivery notes and customs papers",
+    "Track vehicles and update customers",
+    "Check fuel and mileage records"
+   ],
+   "requirements": [
+    "EGCSE with Mathematics and English",
+    "Confident with spreadsheets",
+    "Code 08 licence is an advantage"
+   ],
+   "benefits": [
+    "Transport allowance"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "graduate-trainee-finance",
+   "title": "Graduate Trainee: Finance",
+   "employer": "sibebe-savings",
+   "type": "Graduate programme",
+   "category": "Accounting, banking and insurance",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "postedAgo": 4,
+   "closesIn": 28,
+   "salary": "E8,000 a month",
+   "experience": "No experience needed",
+   "education": "Degree",
+   "summary": "A 24-month programme that rotates you through credit, finance and internal audit.",
+   "duties": [
+    "Work with a mentor in three departments",
+    "Prepare monthly reconciliations",
+    "Present one improvement project each year"
+   ],
+   "requirements": [
+    "Degree in accounting, finance, economics or statistics",
+    "Completed within the last three years",
+    "Average of 60% or higher"
+   ],
+   "benefits": [
+    "Mentor and study support",
+    "Chance of a permanent post"
+   ],
+   "route": "external",
+   "featured": true
+  },
+  {
+   "slug": "procurement-officer",
+   "title": "Procurement Officer",
+   "employer": "ngwenya-build",
+   "type": "Fixed-term contract",
+   "category": "Construction and engineering",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "postedAgo": 5,
+   "closesIn": 9,
+   "salary": null,
+   "experience": "3 to 5 years",
+   "education": "Degree",
+   "summary": "Buy materials and services for road and housing projects at the right price and on time.",
+   "duties": [
+    "Request and compare quotations",
+    "Keep supplier records and contracts",
+    "Check deliveries against orders"
+   ],
+   "requirements": [
+    "Degree or diploma in procurement or supply chain",
+    "Three years in a buying role",
+    "Knowledge of construction materials"
+   ],
+   "benefits": [
+    "Project completion bonus"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "it-support-internship",
+   "title": "IT Support Intern",
+   "employer": "m-tech-business-solutions",
+   "type": "Internship",
+   "category": "IT and telecoms",
+   "town": "Mbabane",
+   "region": "Hhohho",
+   "postedAgo": 1,
+   "closesIn": 20,
+   "salary": "E3,500 a month stipend",
+   "experience": "No experience needed",
+   "education": "Diploma",
+   "summary": "Six months of hands-on support work with a senior technician beside you.",
+   "duties": [
+    "Log and solve support tickets",
+    "Set up laptops, printers and accounts",
+    "Write short how-to guides for clients"
+   ],
+   "requirements": [
+    "Final-year student or recent graduate in IT",
+    "Basic knowledge of Windows and networks",
+    "Patient with people who are not technical"
+   ],
+   "benefits": [
+    "Written reference",
+    "Certification voucher"
+   ],
+   "route": "internal",
+   "featured": true
+  },
+  {
+   "slug": "artisan-apprentice-electrical",
+   "title": "Apprentice Electrician",
+   "employer": "mbuluzi-estates",
+   "type": "Apprenticeship",
+   "category": "Skilled trades",
+   "town": "Simunye",
+   "region": "Lubombo",
+   "postedAgo": 6,
+   "closesIn": 30,
+   "salary": "E4,200 a month",
+   "experience": "No experience needed",
+   "education": "EGCSE or equivalent",
+   "summary": "A three-year apprenticeship in estate workshops, with block release for college.",
+   "duties": [
+    "Assist qualified electricians on pumps and motors",
+    "Keep a training logbook",
+    "Attend college blocks and write trade tests"
+   ],
+   "requirements": [
+    "EGCSE with Mathematics, Physical Science and English",
+    "Aged 18 or older",
+    "Medically fit for workshop duties"
+   ],
+   "benefits": [
+    "Tools and protective clothing supplied",
+    "Estate housing"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "registered-nurse",
+   "title": "Registered Nurse",
+   "employer": "siteki-family-clinic",
+   "type": "Permanent",
+   "category": "Health and social care",
+   "town": "Siteki",
+   "region": "Lubombo",
+   "postedAgo": 2,
+   "closesIn": 14,
+   "salary": "E14,000 to E17,500 a month",
+   "experience": "3 to 5 years",
+   "education": "Degree",
+   "summary": "Lead daily consultations and maternal health sessions at a busy local clinic.",
+   "duties": [
+    "Assess and treat walk-in patients",
+    "Run antenatal and child health sessions",
+    "Keep accurate patient records"
+   ],
+   "requirements": [
+    "Nursing degree or diploma",
+    "Current registration with the nursing council",
+    "Midwifery is an advantage"
+   ],
+   "benefits": [
+    "Uniform allowance",
+    "Relocation support"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "mathematics-teacher",
+   "title": "Mathematics Teacher",
+   "employer": "hlelile-school",
+   "type": "Permanent",
+   "category": "Education and training",
+   "town": "Nhlangano",
+   "region": "Shiselweni",
+   "postedAgo": 7,
+   "closesIn": 18,
+   "salary": null,
+   "experience": "1 to 2 years",
+   "education": "Degree",
+   "summary": "Teach Forms 3 to 5 and help run the after-school maths club.",
+   "duties": [
+    "Plan and teach lessons to EGCSE level",
+    "Mark work and report on progress",
+    "Support learners who are falling behind"
+   ],
+   "requirements": [
+    "Teaching qualification with Mathematics as a major",
+    "Registration as a teacher",
+    "Classroom experience preferred"
+   ],
+   "benefits": [
+    "Housing on site"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "front-desk-receptionist",
+   "title": "Front Desk Receptionist",
+   "employer": "ezulwini-ridge-lodge",
+   "type": "Permanent",
+   "category": "Hospitality and tourism",
+   "town": "Ezulwini",
+   "region": "Hhohho",
+   "postedAgo": 3,
+   "closesIn": 11,
+   "salary": "E5,800 a month",
+   "experience": "1 to 2 years",
+   "education": "Vocational certificate",
+   "summary": "Welcome guests, manage bookings and keep the front desk running over weekends.",
+   "duties": [
+    "Check guests in and out",
+    "Handle bookings and payments",
+    "Answer guest questions about the area"
+   ],
+   "requirements": [
+    "Certificate in hospitality or a year at a front desk",
+    "Clear spoken English",
+    "Able to work shifts"
+   ],
+   "benefits": [
+    "Meals on duty",
+    "Tips"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "youth-programme-coordinator",
+   "title": "Youth Programme Coordinator",
+   "employer": "tfolabantfu-trust",
+   "type": "Fixed-term contract",
+   "category": "NGO and development",
+   "town": "Manzini",
+   "region": "Manzini",
+   "postedAgo": 4,
+   "closesIn": 21,
+   "salary": "E12,500 a month",
+   "experience": "3 to 5 years",
+   "education": "Degree",
+   "summary": "Run a two-year skills project for young people in three constituencies.",
+   "duties": [
+    "Plan training with community leaders",
+    "Manage a small team and a budget",
+    "Report results to funders each quarter"
+   ],
+   "requirements": [
+    "Degree in social science, development or education",
+    "Three years managing community projects",
+    "Valid driver's licence"
+   ],
+   "benefits": [
+    "Field allowance"
+   ],
+   "route": "external",
+   "featured": false
+  },
+  {
+   "slug": "production-supervisor",
+   "title": "Production Supervisor",
+   "employer": "lusutfu-foods",
+   "type": "Permanent",
+   "category": "Manufacturing and textiles",
+   "town": "Matsapha",
+   "region": "Manzini",
+   "postedAgo": 8,
+   "closesIn": 7,
+   "salary": "E11,000 a month",
+   "experience": "3 to 5 years",
+   "education": "Diploma",
+   "summary": "Run one packing line, its people and its daily targets.",
+   "duties": [
+    "Plan shifts and assign work",
+    "Track output, waste and downtime",
+    "Keep safety and hygiene standards"
+   ],
+   "requirements": [
+    "Diploma in production or food technology",
+    "Three years leading a team in a factory",
+    "Understands food safety rules"
+   ],
+   "benefits": [
+    "Production bonus",
+    "Subsidised canteen"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "sales-representative",
+   "title": "Sales Representative",
+   "employer": "lusutfu-foods",
+   "type": "Permanent",
+   "category": "Retail and sales",
+   "town": "Manzini",
+   "region": "Manzini",
+   "postedAgo": 5,
+   "closesIn": 15,
+   "salary": "E6,500 a month plus commission",
+   "experience": "1 to 2 years",
+   "education": "EGCSE or equivalent",
+   "summary": "Look after 80 shops in Manzini and Lubombo and open new ones.",
+   "duties": [
+    "Visit customers on a weekly route",
+    "Take orders and collect payments",
+    "Report on competitor prices"
+   ],
+   "requirements": [
+    "Code 08 licence",
+    "Sales or shop experience",
+    "Good with numbers"
+   ],
+   "benefits": [
+    "Company vehicle on route days"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "security-officer",
+   "title": "Security Officer",
+   "employer": "mdzimba-freight",
+   "type": "Permanent",
+   "category": "Security and cleaning",
+   "town": "Matsapha",
+   "region": "Manzini",
+   "postedAgo": 2,
+   "closesIn": 10,
+   "salary": "E4,300 a month",
+   "experience": "1 to 2 years",
+   "education": "Junior Certificate",
+   "summary": "Guard the depot, control the gate and record every vehicle.",
+   "duties": [
+    "Check vehicles and visitors",
+    "Patrol the yard at night",
+    "Write incident reports"
+   ],
+   "requirements": [
+    "Security training certificate",
+    "Clear record",
+    "Able to work night shifts"
+   ],
+   "benefits": [
+    "Uniform supplied"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "human-resources-intern",
+   "title": "Human Resources Intern",
+   "employer": "mbuluzi-estates",
+   "type": "Internship",
+   "category": "Human resources and legal",
+   "town": "Simunye",
+   "region": "Lubombo",
+   "postedAgo": 1,
+   "closesIn": 25,
+   "salary": "E3,800 a month stipend",
+   "experience": "No experience needed",
+   "education": "Degree",
+   "summary": "Twelve months supporting recruitment, records and training on a large estate.",
+   "duties": [
+    "File and update employee records",
+    "Help arrange interviews and training",
+    "Prepare monthly leave reports"
+   ],
+   "requirements": [
+    "Degree or diploma in human resources",
+    "Careful with confidential information",
+    "Comfortable with Excel"
+   ],
+   "benefits": [
+    "Accommodation",
+    "Mentor"
+   ],
+   "route": "internal",
+   "featured": false
+  },
+  {
+   "slug": "part-time-bookkeeper",
+   "title": "Bookkeeper (part time)",
+   "employer": "tfolabantfu-trust",
+   "type": "Part time",
+   "category": "Accounting, banking and insurance",
+   "town": "Manzini",
+   "region": "Manzini",
+   "postedAgo": 9,
+   "closesIn": 19,
+   "salary": "E5,000 a month, 20 hours a week",
+   "experience": "3 to 5 years",
+   "education": "Diploma",
+   "summary": "Keep project books up to date and ready for audit.",
+   "duties": [
+    "Capture invoices and receipts",
+    "Reconcile two bank accounts",
+    "Prepare monthly project reports"
+   ],
+   "requirements": [
+    "Diploma in accounting",
+    "Three years of bookkeeping",
+    "Has used Sage, Pastel or similar"
+   ],
+   "benefits": [
+    "Flexible hours"
+   ],
+   "route": "internal",
+   "featured": false
+  }
+ ],
+ "articles": [
+  {
+   "slug": "cv-writing-tips",
+   "title": "How to write a CV that gets read",
+   "category": "CV writing",
+   "icon": "file",
+   "minutes": 5,
+   "intro": "A recruiter may spend under a minute on your CV the first time. Put what matters for this job in the top half of page one.",
+   "sections": [
+    {
+     "h": "What to include",
+     "list": [
+      "Name, phone number, email and town. Leave out your ID number and bank details.",
+      "Three lines on who you are and what you want to do next.",
+      "Work history, newest first, with dates.",
+      "Education, newest first. Add subjects and symbols if you left school recently.",
+      "Skills you can prove, and languages.",
+      "Two people who have agreed to be a reference."
+     ]
+    },
+    {
+     "h": "Write results, not duties",
+     "p": [
+      "\"Responsible for sales\" tells the reader little. \"Served about 60 customers a day and balanced the till each evening\" shows what you can do."
+     ]
+    },
+    {
+     "h": "If you have no work experience",
+     "p": [
+      "Use school projects, church or community work, family business, sport and short courses. Say what you did and what came of it."
+     ]
+    },
+    {
+     "h": "Before you send it",
+     "list": [
+      "Keep it to two pages.",
+      "Match your words to the words in the advert, truthfully.",
+      "Ask someone else to check spelling.",
+      "Save it as a PDF named with your own name."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "interview-preparation",
+   "title": "Interview preparation: the day before and the day itself",
+   "category": "Interviews",
+   "icon": "mic",
+   "minutes": 6,
+   "intro": "Most interviews ask the same few things: can you do the work, will you stay, and will people enjoy working with you.",
+   "sections": [
+    {
+     "h": "The day before",
+     "list": [
+      "Read the advert again and note its three main requirements.",
+      "Prepare one real example for each.",
+      "Look up what the organisation does and where it operates.",
+      "Print your CV and certificates. Plan your transport and add an hour."
+     ]
+    },
+    {
+     "h": "Answer with a short story",
+     "p": [
+      "Say what the situation was, what you did, and how it ended. Two minutes is enough. Practise aloud with a friend."
+     ]
+    },
+    {
+     "h": "Questions to expect",
+     "list": [
+      "Tell us about yourself.",
+      "Why do you want this job?",
+      "Tell us about a problem you solved.",
+      "What are you still learning?",
+      "What salary do you expect?"
+     ]
+    },
+    {
+     "h": "Questions to ask them",
+     "list": [
+      "What would a good first three months look like?",
+      "Who would I work with each day?",
+      "When will you let candidates know?"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "choosing-a-career",
+   "title": "Choosing a career when you are not sure",
+   "category": "Career guidance",
+   "icon": "compass",
+   "minutes": 5,
+   "intro": "You do not need to choose a job for life. You need a good next step that keeps other doors open.",
+   "sections": [
+    {
+     "h": "Start with three lists",
+     "list": [
+      "Subjects or tasks you do well without being pushed.",
+      "Work you have seen up close and could picture yourself doing.",
+      "Skills that several kinds of employers ask for."
+     ]
+    },
+    {
+     "h": "Test it cheaply",
+     "p": [
+      "Before you pay for a course, spend a day with someone who does the job. Ask what a bad day looks like and how they got in."
+     ]
+    },
+    {
+     "h": "Check demand",
+     "p": [
+      "Look at vacancies on this site for a month. Count how often the job appears, in which region, and what it asks for."
+     ]
+    },
+    {
+     "h": "Keep a second option",
+     "p": [
+      "Choose a first plan and a nearby plan that uses the same subjects. If you want nursing, think about pharmacy assistant or community health work too."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "switching-careers",
+   "title": "How to switch careers without starting from zero",
+   "category": "Career guidance",
+   "icon": "shuffle",
+   "minutes": 7,
+   "intro": "Most of what you know still counts. A switch works best when you move one thing at a time: the industry or the job, not both.",
+   "sections": [
+    {
+     "h": "List what carries over",
+     "p": [
+      "Write down what you do each week, then rewrite it without your industry's words. \"Handled parents' complaints\" becomes \"handled difficult customers calmly\"."
+     ]
+    },
+    {
+     "h": "Find the gap",
+     "p": [
+      "Compare five adverts for the job you want. Whatever appears in three or more and is not on your list is your gap. Close the biggest one first."
+     ]
+    },
+    {
+     "h": "Get proof before you resign",
+     "list": [
+      "Volunteer for a related task where you already work.",
+      "Do one small project you can show.",
+      "Take a short course that ends in something you made."
+     ]
+    },
+    {
+     "h": "Plan the money",
+     "p": [
+      "You may start on lower pay. Work out how many months you can manage and agree on it at home before you move."
+     ]
+    },
+    {
+     "h": "Explain it simply",
+     "p": [
+      "In one sentence, say what you did, what you noticed you were good at, and why this job is the next step."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "skills-development",
+   "title": "Skills worth building this year",
+   "category": "Skills",
+   "icon": "trend",
+   "minutes": 4,
+   "intro": "Pick one skill that employers ask for, practise it for eight weeks, and finish with something you can show.",
+   "sections": [
+    {
+     "h": "Useful in almost any office",
+     "list": [
+      "Spreadsheets: formulas, sorting and simple charts",
+      "Clear email and report writing",
+      "Basic bookkeeping",
+      "Customer service on the phone and WhatsApp"
+     ]
+    },
+    {
+     "h": "Useful with your hands",
+     "list": [
+      "Electrical and solar installation",
+      "Welding and fabrication",
+      "Plumbing",
+      "Vehicle maintenance"
+     ]
+    },
+    {
+     "h": "How to choose a course",
+     "list": [
+      "Ask who recognises the certificate.",
+      "Ask to speak to someone who finished it.",
+      "Get the full cost in writing, including exam fees.",
+      "Be careful of anyone who guarantees a job."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "scholarships",
+   "title": "Scholarships and study loans: where to start",
+   "category": "Scholarships",
+   "icon": "cap",
+   "minutes": 5,
+   "intro": "Government study loans are applied for online, and the window is short. Get your documents ready before it opens.",
+   "sections": [
+    {
+     "h": "Government of Eswatini",
+     "p": [
+      "The Ministry of Labour and Social Security takes applications at slas.gov.sz. In 2025 applications closed on 30 June. Applicants needed an acceptance letter from a university or college. Check the Ministry's own notice for this year's dates and rules."
+     ],
+     "link": [
+      "https://www.slas.gov.sz",
+      "Open slas.gov.sz"
+     ]
+    },
+    {
+     "h": "Documents to prepare",
+     "list": [
+      "Your school-leaving certificate",
+      "Acceptance letter from the institution",
+      "Certified copy of your ID",
+      "Parent or guardian details"
+     ]
+    },
+    {
+     "h": "Avoid scams",
+     "p": [
+      "A real scholarship does not ask you to pay to be selected. Apply on the official website, not through a stranger on social media."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "job-search-tips",
+   "title": "A weekly plan for finding work",
+   "category": "Job search",
+   "icon": "search",
+   "minutes": 4,
+   "intro": "Ten careful applications beat a hundred copied ones. Treat your search like a part-time job.",
+   "sections": [
+    {
+     "h": "A simple week",
+     "list": [
+      "Monday: search new vacancies and save the ones that fit.",
+      "Tuesday and Wednesday: write two good applications a day.",
+      "Thursday: follow up on applications older than two weeks.",
+      "Friday: contact one person who works where you want to work."
+     ]
+    },
+    {
+     "h": "Keep a record",
+     "p": [
+      "Note the employer, date, closing date and who you spoke to. My Applications on this site does this for you, including jobs you applied for elsewhere."
+     ]
+    },
+    {
+     "h": "Tell people",
+     "p": [
+      "Many jobs are filled through someone who knew someone. Say clearly what work you want and where."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "spot-a-job-scam",
+   "title": "How to spot a fake job advert",
+   "category": "Job search",
+   "icon": "shield",
+   "minutes": 3,
+   "intro": "No genuine employer charges you to be hired.",
+   "sections": [
+    {
+     "h": "Walk away if",
+     "list": [
+      "You are asked to pay for registration, training, a uniform or a medical before starting.",
+      "You get an offer without an interview.",
+      "They want your bank PIN or a one-time code.",
+      "The pay is far higher than similar jobs.",
+      "They will not give an office address or a landline."
+     ]
+    },
+    {
+     "h": "Check first",
+     "p": [
+      "Call the organisation on a number you found yourself, not the one in the advert. Ask whether the vacancy is real."
+     ]
+    },
+    {
+     "h": "Report it",
+     "p": [
+      "Use Report this vacancy on any job page. Reported adverts are checked by a person."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "where-to-study",
+   "title": "Where to study in Eswatini",
+   "category": "Study",
+   "icon": "school",
+   "minutes": 4,
+   "intro": "Start from the job you want, then find which institution offers the qualification employers ask for.",
+   "sections": [
+    {
+     "h": "Universities",
+     "list": [
+      "University of Eswatini",
+      "Southern Africa Nazarene University",
+      "Eswatini Medical Christian University",
+      "Limkokwing University of Creative Technology"
+     ]
+    },
+    {
+     "h": "Technical and vocational",
+     "list": [
+      "Eswatini College of Technology (ECOT), Mbabane",
+      "Gwamile Vocational and Commercial Training Institute, Matsapha"
+     ]
+    },
+    {
+     "h": "Questions to ask before you apply",
+     "list": [
+      "Is the programme accredited, and by whom?",
+      "What symbols do I need?",
+      "What does the full programme cost, not only the first year?",
+      "Does it include a work placement?",
+      "When do applications close?"
+     ]
+    }
+   ]
+  }
+ ],
+ "switch": {
+  "origins": [
+   {
+    "id": "teaching",
+    "name": "Teaching",
+    "skills": [
+     "Explaining things clearly",
+     "Planning",
+     "Handling groups"
+    ],
+    "to": [
+     [
+      "Training and development officer",
+      "Staff training needs the same planning and delivery you already do.",
+      "A short course in adult learning or HR"
+     ],
+     [
+      "Youth or community programme coordinator",
+      "You know how to run activities and report on them.",
+      "Budgeting and funder reports"
+     ],
+     [
+      "Customer success or support",
+      "Patience and clear explanations are the main skill.",
+      "The product and a ticket system"
+     ]
+    ]
+   },
+   {
+    "id": "retail",
+    "name": "Shop or retail work",
+    "skills": [
+     "Customer service",
+     "Cash handling",
+     "Stock control"
+    ],
+    "to": [
+     [
+      "Bank or savings customer officer",
+      "You already deal with money and people all day.",
+      "Basic banking or business certificate"
+     ],
+     [
+      "Sales representative",
+      "You know what customers ask for and why they buy.",
+      "Driver's licence and route planning"
+     ],
+     [
+      "Stores or procurement assistant",
+      "Stock counts and supplier orders carry over directly.",
+      "Spreadsheets"
+     ]
+    ]
+   },
+   {
+    "id": "admin",
+    "name": "Office administration",
+    "skills": [
+     "Records",
+     "Scheduling",
+     "Written communication"
+    ],
+    "to": [
+     [
+      "Human resources assistant",
+      "Records, leave and interviews are close to what you do.",
+      "Labour law basics"
+     ],
+     [
+      "Bookkeeper",
+      "You are used to accuracy and deadlines.",
+      "Bookkeeping certificate and accounting software"
+     ],
+     [
+      "Project administrator",
+      "You already keep people and paper on schedule.",
+      "Project planning basics"
+     ]
+    ]
+   },
+   {
+    "id": "security",
+    "name": "Security",
+    "skills": [
+     "Alertness",
+     "Report writing",
+     "Reliability"
+    ],
+    "to": [
+     [
+      "Health and safety assistant",
+      "You spot risk and write it down.",
+      "Occupational health and safety certificate"
+     ],
+     [
+      "Control room or dispatch operator",
+      "Calm radio work and logging transfer well.",
+      "Computer skills"
+     ],
+     [
+      "Facilities assistant",
+      "You know the building and its routines.",
+      "Basic maintenance skills"
+     ]
+    ]
+   },
+   {
+    "id": "farming",
+    "name": "Farming or estate work",
+    "skills": [
+     "Practical problem solving",
+     "Machinery",
+     "Working to seasons"
+    ],
+    "to": [
+     [
+      "Irrigation or machinery technician",
+      "You know what breaks and when it matters.",
+      "Trade certificate"
+     ],
+     [
+      "Agricultural sales",
+      "Farmers trust people who have done the work.",
+      "Sales skills and a driver's licence"
+     ],
+     [
+      "Community garden or extension assistant",
+      "You can show people how it is done.",
+      "Agriculture certificate"
+     ]
+    ]
+   },
+   {
+    "id": "it",
+    "name": "IT support",
+    "skills": [
+     "Troubleshooting",
+     "Explaining technology",
+     "Working through tickets"
+    ],
+    "to": [
+     [
+      "Software developer",
+      "You already understand systems and users.",
+      "One programming language and a project to show"
+     ],
+     [
+      "Data analyst",
+      "Logical thinking and tools come easily.",
+      "Spreadsheets, SQL and basic statistics"
+     ],
+     [
+      "Network or cyber security technician",
+      "A natural next step from support.",
+      "Recognised network certification"
+     ]
+    ]
+   },
+   {
+    "id": "none",
+    "name": "Just finished school or studies",
+    "skills": [
+     "Up-to-date knowledge",
+     "Time to train",
+     "Willing to learn"
+    ],
+    "to": [
+     [
+      "Internship",
+      "Shortest route to a first reference.",
+      "A one-page CV"
+     ],
+     [
+      "Graduate programme",
+      "Structured training if you have a degree.",
+      "Good results and a clear application"
+     ],
+     [
+      "Apprenticeship",
+      "Earn while you learn a trade.",
+      "Mathematics and science at school level"
+     ]
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "regions": {
+   "Hhohho": [
+    "Mbabane",
+    "Ezulwini",
+    "Lobamba",
+    "Piggs Peak",
+    "Ngwenya",
+    "Bulembu",
+    "Buhleni"
+   ],
+   "Manzini": [
+    "Manzini",
+    "Matsapha",
+    "Kwaluseni",
+    "Malkerns",
+    "Luyengo",
+    "Bhunya",
+    "Mankayane"
+   ],
+   "Lubombo": [
+    "Siteki",
+    "Big Bend",
+    "Simunye",
+    "Mhlume",
+    "Tshaneni",
+    "Siphofaneni"
+   ],
+   "Shiselweni": [
+    "Nhlangano",
+    "Hlatikhulu",
+    "Hluthi",
+    "Lavumisa"
+   ]
+  },
+  "categories": [
+   "Accounting, banking and insurance",
+   "Administration and customer service",
+   "Agriculture, sugar and forestry",
+   "Construction and engineering",
+   "Education and training",
+   "Government and parastatals",
+   "Health and social care",
+   "Hospitality and tourism",
+   "Human resources and legal",
+   "IT and telecoms",
+   "Manufacturing and textiles",
+   "NGO and development",
+   "Retail and sales",
+   "Security and cleaning",
+   "Skilled trades",
+   "Transport and logistics"
+  ],
+  "types": [
+   "Permanent",
+   "Fixed-term contract",
+   "Part time",
+   "Temporary",
+   "Internship",
+   "Graduate programme",
+   "Apprenticeship"
+  ],
+  "education": [
+   "Junior Certificate",
+   "EGCSE or equivalent",
+   "Vocational certificate",
+   "Diploma",
+   "Degree",
+   "Postgraduate"
+  ],
+  "experience": [
+   "No experience needed",
+   "1 to 2 years",
+   "2 to 4 years",
+   "3 to 5 years",
+   "More than 5 years"
+  ]
+ }
+}

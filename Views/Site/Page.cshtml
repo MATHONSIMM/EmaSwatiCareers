@@ -1,0 +1,37 @@
+@model PageModel
+@inject SiteStore Store
+@inject IConfiguration Config
+@{ Layout = null; var baseUrl = (Config["Site:BaseUrl"] ?? "").TrimEnd('/'); }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@Model.Title</title>
+    <meta name="description" content="@Model.Description">
+    @if (!Model.Index) { <meta name="robots" content="noindex"> }
+    <link rel="canonical" href="@(baseUrl + Model.Path)">
+    <meta property="og:title" content="@Model.Title">
+    <meta property="og:description" content="@Model.Description">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="@(baseUrl + Model.Path)">
+    <meta property="og:image" content="@(baseUrl)/img/icon-512.png">
+    <meta name="theme-color" content="#073B8C">
+    <link rel="icon" type="image/png" href="/img/icon-64.png">
+    <link rel="apple-touch-icon" href="/img/icon-192.png">
+    <link rel="stylesheet" href="/app/site.css" asp-append-version="true">
+    @if (Model.JsonLd is not null) { <script type="application/ld+json">@Html.Raw(Model.JsonLd)</script> }
+</head>
+<body>
+    <div id="root">
+        <main class="wrap pad">
+            <h1>@Model.Heading</h1>
+            <p>@Model.Intro</p>
+            @if (Model.Points.Count > 0) { <ul>@foreach (var p in Model.Points) { <li>@p</li> }</ul> }
+            @if (Model.Links.Count > 0) { <ul>@foreach (var (text, url) in Model.Links) { <li><a href="@url">@text</a></li> }</ul> }
+        </main>
+    </div>
+    <script type="application/json" id="site-data">@Html.Raw(Store.Json)</script>
+    <script src="/app/site.js" asp-append-version="true"></script>
+</body>
+</html>
